@@ -18,10 +18,11 @@ Los proyectos completos están en repositorios aparte (ver mi perfil).
 
 | Archivo | Tema |
 |---|---|
-| `00_setup_tabla_silos.sql` | Crea y carga la tabla `silos` (12 filas, incluye valores NULL) |
+| `00_setup_tabla_silos.sql` | Crea y carga las tablas `silos` (12 filas) y `sensores` (16 filas, relacionadas por clave foránea) |
 | `01_select_where_orderby.sql` | SELECT, WHERE, ORDER BY, LIMIT, LIKE, IN |
 | `02_null_distinct.sql` | NULL, IS NULL, COALESCE, expresiones, DISTINCT |
 | `03_logica_null_y_expresiones.sql` | Lógica de tres valores con NULL, BETWEEN, concatenación, porcentajes |
+| `04_joins.sql` | INNER, LEFT, FULL y self-join; anti-join; filtros en ON vs WHERE |
 
 **Ejecución:**
 
