@@ -23,6 +23,7 @@ Los proyectos completos están en repositorios aparte (ver mi perfil).
 | `02_null_distinct.sql` | NULL, IS NULL, COALESCE, expresiones, DISTINCT |
 | `03_logica_null_y_expresiones.sql` | Lógica de tres valores con NULL, BETWEEN, concatenación, porcentajes |
 | `04_joins.sql` | INNER, LEFT, FULL y self-join; anti-join; filtros en ON vs WHERE |
+| `05_agregacion.sql` | COUNT, SUM, AVG, GROUP BY, HAVING, STRING_AGG; conteos con ceros y fan-out |
 
 **Ejecución:**
 
